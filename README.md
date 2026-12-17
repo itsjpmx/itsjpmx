@@ -24,19 +24,11 @@ Currently developing my skills in software engineering, application development,
 
 **Languages**
 
-- TypeScript
-- JavaScript
-- PHP
-- Java
-- Python
-- C
-- C++
+TypeScript, JavaScript, PHP, Java, Python, C, C++
 
 **Frameworks & Technologies**
 
-- Angular
-- Ionic
-- Firebase
+Angular, Ionic, Firebase
 
 ---
 
