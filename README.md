@@ -1,4 +1,4 @@
-# # Hey, I'm Juan Pablo 👋
+# Hello, I'm Juan Pablo Martínez.
 
 ### Software Development Student | Developer | Problem Solver
 
