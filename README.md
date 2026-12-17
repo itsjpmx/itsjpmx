@@ -1,16 +1,60 @@
-## Hi there 👋
+# Hi, I'm Juan Pablo 👋
 
-<!--
-**itsjpmx/itsjpmx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Development Student | Developer | Problem Solver
 
-Here are some ideas to get you started:
+I'm interested in software development, building applications, and designing solutions to real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring new technologies, automating processes, and transforming ideas into functional software.
+
+Currently developing my skills in software engineering, application development, and system design.
+
+---
+
+### What drives me:
+
+- 💻 Building functional software applications.
+- ⚙️ Process automation and optimization.
+- 🧩 Solving technical problems.
+- 🚀 Exploring new technologies and tools.
+- 🏗️ Writing maintainable and organized code.
+
+---
+
+### Technologies & Tools
+
+**Languages**
+
+- TypeScript
+- JavaScript
+- PHP
+- Java
+- Python
+- C
+- C++
+
+**Frameworks & Technologies**
+
+- Angular
+- Ionic
+- Firebase
+
+**Tools**
+
+- Git
+- GitHub
+
+---
+
+### Featured Projects
+
+**PAWTH — Emotional Wellbeing Web Application**
+
+A web application developed using Angular, Ionic, TypeScript, and Firebase.
+
+---
+
+### Currently
+
+- 🎓 Studying at ITESO.
+- 💻 Working on software development projects.
+- 📚 Expanding my technical knowledge.
