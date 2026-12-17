@@ -38,11 +38,6 @@ Currently developing my skills in software engineering, application development,
 - Ionic
 - Firebase
 
-**Tools**
-
-- Git
-- GitHub
-
 ---
 
 ### Featured Projects
